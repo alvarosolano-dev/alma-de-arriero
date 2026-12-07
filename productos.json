@@ -1,0 +1,217 @@
+{
+  "updatedAt": 1,
+  "settings": {
+    "whatsapp": "5493875799749",
+    "shippingFee": 3000,
+    "shippingPriceList": "salta",
+    "instagram": "almadearriero.vid",
+    "facebook": "https://www.facebook.com/search/top?q=Alma%20de%20Arriero%20-%20Vino",
+    "spotify1": "https://open.spotify.com/search/folklore%20argentino%20cl%C3%A1sico/playlists",
+    "spotify2": "https://open.spotify.com/search/folklore%20contempor%C3%A1neo/playlists",
+    "passHash": "68e6bee69a3b82ab4011a0a70d216dcb980d40689af5556ff3ad13bd175a825a"
+  },
+  "products": [
+    {
+      "id": "bp-malbec-roble",
+      "name": "Bendito Pecado",
+      "sub": "Malbec Roble",
+      "category": "unidades",
+      "img": "bendito_malbec_roble",
+      "priceCalafate": 10500,
+      "priceSalta": 9500,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Mendoza",
+        "alcohol": "13,3%",
+        "vista": "Rojo profundo con reflejos violáceos, brillante y de buena intensidad.",
+        "nariz": "Notas de frutas rojas maduras como ciruela y cereza, con vainilla, chocolate y un toque de madera por su paso en roble.",
+        "boca": "Entrada amable, taninos redondos y maduros. Buena estructura, equilibrio entre fruta y madera. Final persistente y elegante.",
+        "maridaje": "Carnes rojas grilladas, empanadas de carne, pastas con salsas especiadas o quesos semiduros."
+      }
+    },
+    {
+      "id": "bp-cabernet",
+      "name": "Bendito Pecado",
+      "sub": "Cabernet Sauvignon Roble",
+      "category": "unidades",
+      "img": "bendito_cabernet",
+      "priceCalafate": 10500,
+      "priceSalta": 9500,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Mendoza",
+        "alcohol": "13,3%",
+        "vista": "Rojo rubí con tonos teja en los bordes, brillante y de buena capa.",
+        "nariz": "Aromas intensos a pimiento rojo asado, cassis, pimienta negra y una sutil nota de tabaco y cuero.",
+        "boca": "Cuerpo medio a robusto, taninos presentes pero bien domados. Acidez equilibrada, final largo con recuerdos especiados.",
+        "maridaje": "Carnes de caza, asados, platos especiados o quesos curados."
+      }
+    },
+    {
+      "id": "bp-pink",
+      "name": "Bendito Pecado",
+      "sub": "Pink de Malbec",
+      "category": "unidades",
+      "img": "bendito_pink",
+      "priceCalafate": 9900,
+      "priceSalta": 9000,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Vista Flores, Valle de Uco – Mendoza",
+        "alcohol": "11,8%",
+        "vista": "Rosa pálido con destellos salmón, limpio y brillante.",
+        "nariz": "Aromas intensos a frutas rojas frescas como frutilla y cereza, con notas sutiles de flores blancas y un leve toque cítrico.",
+        "boca": "Entrada suave y ligera, acidez equilibrada. Cuerpo medio, final frutado, corto pero armónico.",
+        "maridaje": "Ensaladas frescas, sushi, ceviches, quesos suaves, bruschettas o bien frío como aperitivo de verano."
+      }
+    },
+    {
+      "id": "finca-casas-viejas",
+      "name": "Finca Casas Viejas",
+      "sub": "Malbec",
+      "category": "unidades",
+      "img": "finca_casas_viejas",
+      "priceCalafate": 9700,
+      "priceSalta": 8800,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Mendoza",
+        "alcohol": "13%",
+        "vista": "Rojo violáceo brillante, típico del Malbec joven. Atractivo y vivaz.",
+        "nariz": "Aromas francos y frescos a frutos rojos, perfecto para beber sin complicaciones.",
+        "boca": "Ligero, jugoso y de fácil entrada.",
+        "maridaje": "Pizzas, pastas con salsas suaves, hamburguesas caseras o tablas de fiambres y quesos jóvenes."
+      }
+    },
+    {
+      "id": "asi-como-soy",
+      "name": "Así Como Soy",
+      "sub": "Malbec Joven",
+      "category": "unidades",
+      "img": "asi_como_soy",
+      "priceCalafate": 9300,
+      "priceSalta": 8500,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Valle de Uco – Mendoza",
+        "alcohol": "13%",
+        "vista": "Rojo violáceo intenso con matices púrpura, típico del Malbec joven sin crianza.",
+        "nariz": "Aromas limpios a frutas rojas y negras: ciruela, cereza, mora, con notas florales y un dejo herbal.",
+        "boca": "Cuerpo medio y textura amable. Jugoso, frutado y con taninos jóvenes y suaves.",
+        "maridaje": "Empanadas criollas, carnes asadas, pizzas, pastas con salsa de tomate."
+      }
+    },
+    {
+      "id": "marcos-pizarro",
+      "name": "Marcos Pizarro",
+      "sub": "Malbec Reserva 2020",
+      "category": "reserva",
+      "img": "marcos_pizarro",
+      "priceCalafate": 17000,
+      "priceSalta": 15500,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Mendoza, Argentina",
+        "alcohol": "14%",
+        "vista": "Rojo profundo, capa alta.",
+        "nariz": "Fruta negra madura, especias dulces y notas de crianza.",
+        "boca": "Estructurado, taninos firmes y sedosos, final largo.",
+        "maridaje": "Carnes rojas, guisos de cocción lenta, quesos añejados."
+      }
+    },
+    {
+      "id": "nueve-raices",
+      "name": "9 Raíces de Mendoza",
+      "sub": "Malbec Reserva · Valle de Uco",
+      "category": "reserva",
+      "img": "nueve_raices",
+      "priceCalafate": 18000,
+      "priceSalta": 16500,
+      "active": true,
+      "desc": "",
+      "notes": {
+        "origen": "Valle de Uco, Mendoza",
+        "alcohol": "14%",
+        "vista": "Rojo intenso con destellos violáceos.",
+        "nariz": "Frutos negros, cacao y un fino toque de barrica.",
+        "boca": "Cuerpo pleno, taninos elegantes, gran persistencia.",
+        "maridaje": "Cordero, carnes a la parrilla, pastas rellenas."
+      }
+    },
+    {
+      "id": "combo-doble",
+      "name": "Combo Doble",
+      "sub": "Bendito Pecado Malbec + Cabernet Sauvignon",
+      "category": "combos",
+      "img": "",
+      "combo": [
+        "bendito_malbec_roble",
+        "bendito_cabernet"
+      ],
+      "priceCalafate": 19800,
+      "priceSalta": 18000,
+      "active": true,
+      "desc": "",
+      "notes": null
+    },
+    {
+      "id": "combo-triple",
+      "name": "Combo Triple",
+      "sub": "Finca Casas Viejas + Bendito Pecado Malbec + Bendito Pecado Cabernet",
+      "category": "combos",
+      "img": "",
+      "combo": [
+        "finca_casas_viejas",
+        "bendito_malbec_roble",
+        "bendito_cabernet"
+      ],
+      "priceCalafate": 28600,
+      "priceSalta": 26000,
+      "active": true,
+      "desc": "",
+      "notes": null
+    },
+    {
+      "id": "copa-malbec",
+      "name": "Bendito Pecado + Copa",
+      "sub": "Malbec Roble",
+      "category": "copas",
+      "img": "bendito_malbec_roble",
+      "priceCalafate": 12700,
+      "priceSalta": 11500,
+      "active": true,
+      "desc": "",
+      "notes": null
+    },
+    {
+      "id": "copa-cabernet",
+      "name": "Bendito Pecado + Copa",
+      "sub": "Cabernet Sauvignon Roble",
+      "category": "copas",
+      "img": "bendito_cabernet",
+      "priceCalafate": 12700,
+      "priceSalta": 11500,
+      "active": true,
+      "desc": "",
+      "notes": null
+    },
+    {
+      "id": "copa-casasviejas",
+      "name": "Finca Casas Viejas + Copa",
+      "sub": "Malbec",
+      "category": "copas",
+      "img": "finca_casas_viejas",
+      "priceCalafate": 11900,
+      "priceSalta": 10800,
+      "active": true,
+      "desc": "",
+      "notes": null
+    }
+  ]
+}
